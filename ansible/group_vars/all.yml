@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/shevchenkooooo2006-star/devops-ci-app-v2"
+app_tag: "59d0ad6eb681fec0aa9bf1b6598789e570aba3d6"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
